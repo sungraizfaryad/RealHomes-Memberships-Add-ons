@@ -1,0 +1,53 @@
+/* RealHomes Memberships Add-ons — admin styles */
+
+.rhma-addon-table .rhma-price-prefix {
+	display: inline-block;
+	margin-right: 4px;
+	font-weight: 600;
+}
+
+.rhma-options-wrap {
+	margin-bottom: 8px;
+}
+
+.rhma-option-row {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	margin-bottom: 6px;
+}
+
+.rhma-option-row input[type="text"] {
+	flex: 1 1 auto;
+	max-width: 480px;
+}
+
+.rhma-option-remove {
+	line-height: 1;
+	padding: 0 8px;
+}
+
+/* Attach multi-select on the membership package screen */
+.rhma-attach-select {
+	min-width: 320px;
+	max-width: 480px;
+	padding: 4px;
+}
+
+.rhma-attach-select option {
+	padding: 6px 8px;
+}
+
+/* Price behaviour notes + price history (scannable bullets under the price field) */
+.rhma-price-notes,
+.rhma-price-history {
+	margin: 6px 0 0 18px;
+	list-style: disc;
+}
+
+.rhma-price-notes li,
+.rhma-price-history li {
+	margin: 0 0 3px;
+}
+
+/* Select2 multi-select uses its default theme (no brand overrides). */
